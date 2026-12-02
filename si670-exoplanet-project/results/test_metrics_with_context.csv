@@ -1,0 +1,6 @@
+,Accuracy,Balanced Accuracy,Precision,Recall,F1,ROC AUC,PR AUC
+Baseline (always 1 planet),0.754,0.5,0.0,0.0,0.0,0.5,0.246
+Logistic Regression,0.614,0.546,0.295,0.413,0.344,0.582,0.321
+k-Nearest Neighbors,0.754,0.513,0.5,0.039,0.072,0.652,0.371
+Decision Tree,0.538,0.556,0.286,0.592,0.386,0.595,0.304
+Random Forest,0.729,0.623,0.445,0.413,0.428,0.698,0.42
