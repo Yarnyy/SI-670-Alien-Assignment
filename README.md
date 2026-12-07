@@ -66,11 +66,7 @@ A full run takes about 1–2 minutes on a laptop. All randomness uses `RANDOM_ST
 
 | Path | Contents |
 |---|---|
-| `figures/fig1_class_balance.png` … `fig8_precision_recall_tradeoff.png` | Eight 300 dpi figures used in the poster and report |
-| `results/test_metrics_stellar_only.csv` | Test-set metrics for every model, stellar features only |
-| `results/test_metrics_with_context.csv` | Same, with observational context features added |
-| `results/roc_auc_stellar_vs_context.csv` | ROC AUC comparison between the two feature sets |
-| `results/permutation_importance_stellar.csv` | Permutation importance for the best model |
+
 
 See [ANALYSIS_NOTES.md](ANALYSIS_NOTES.md) for the pipeline details, result tables, and interpretation.
 
