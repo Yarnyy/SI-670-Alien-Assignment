@@ -1,5 +1,5 @@
 ,Stellar only,Stellar + context
 Logistic Regression,0.572,0.582
-k-Nearest Neighbors,0.643,0.652
-Decision Tree,0.61,0.595
-Random Forest,0.712,0.698
+k-Nearest Neighbors,0.643,0.649
+Decision Tree,0.61,0.604
+Random Forest,0.713,0.694
