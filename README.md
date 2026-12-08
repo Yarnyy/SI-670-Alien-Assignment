@@ -96,7 +96,7 @@ Adding distance, brightness, number of stars, and discovery method changes ROC A
 - **Detection bias:** a star with "1 known planet" may have more planets that haven't been found yet, so the labels are noisy.
 - **Selection bias:** after cleaning, about 99% of stars were found by transit (81%) or radial velocity (18%), so the results mostly describe those survey populations.
 - **Missing data is not random:** only 8% of the dropped stars are multi-planet hosts, compared with 24% of the kept stars.
-- **Snapshot of a changing catalog:** the archive updates often, so a newer download will give slightly different counts and scores. Some models also vary slightly between runs, so a re-run may differ from the tables above in the second or third decimal.
+- **Snapshot of a changing catalog:** the archive updates often, so a newer download will give slightly different counts and scores. Re-runs on the same machine give identical numbers, but running on a different computer or Python setup can shift some scores in the second or third decimal.
 
 ## Figures
 
